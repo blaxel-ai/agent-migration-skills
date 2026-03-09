@@ -1,0 +1,31 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build zips
+        run: |
+          zip -r daytona.zip daytona/
+          zip -r e2b.zip e2b/
+          zip -r modal.zip modal/
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            daytona.zip
+            e2b.zip
+            modal.zip
+          generate_release_notes: true

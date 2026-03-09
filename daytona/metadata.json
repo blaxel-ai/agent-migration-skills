@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "organization": "Blaxel",
+  "date": "March 2026",
+  "abstract": "Use when migrating sandbox code from Daytona (@daytonaio/sdk or daytona_sdk) to Blaxel (@blaxel/core or blaxel). Covers API mapping for sandbox creation, process execution, filesystem operations, and authentication in both TypeScript and Python. Reach for this skill when you encounter Daytona SDK imports or need to replace Daytona sandbox calls with Blaxel equivalents.",
+  "references": [
+    "https://docs.blaxel.ai"
+  ]
+}
